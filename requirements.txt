@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+mlxtend
+fastapi
+uvicorn
+openpyxl
+jupyter

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Basket AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 Smart Basket AI</h1>
+    <p>AI-Powered Product Recommendation System</p>
+</header>
+
+<main>
+    <section class="hero">
+        <h2>Discover Products That Go Together</h2>
+        <p>Find smart product recommendations using Market Basket Analysis.</p>
+    </section>
+
+    <section class="recommendation-box">
+        <h2>Product Recommendation</h2>
+
+        <label for="product">Select Your Product</label>
+
+        <select id="product">
+            <option value="">Choose a product</option>
+            <option value="REGENCY TEA PLATE PINK">REGENCY TEA PLATE PINK</option>
+            <option value="REGENCY TEA PLATE GREEN">REGENCY TEA PLATE GREEN</option>
+            <option value="REGENCY TEA PLATE ROSES">REGENCY TEA PLATE ROSES</option>
+        </select>
+
+        <button id="recommendBtn" onclick="getRecommendations()">
+            Get Recommendations
+        </button>
+
+        <div id="results">
+            <h3>Recommended Products</h3>
+            <div id="recommendationList">
+                Your recommendations will appear here.
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Market Basket Analysis | Powered by Machine Learning</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
